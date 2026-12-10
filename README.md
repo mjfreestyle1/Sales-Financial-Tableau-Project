@@ -27,7 +27,7 @@ This project focuses on analyzing sales performance using Tableau. An interactiv
 - **Sales by Sub-Category:** Detailed product performance.
 
 ## 🖼️ Dashboard Preview
-![Sales Dashboard](Dashboard_Screenshot.png)
+![Sales Dashboard](Sales-Financial-Tableau-Project.twbx)
 
 ## 📁 Project Files
 - `Sales_Dashboard.twbx` – Packaged Tableau workbook.
