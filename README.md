@@ -31,7 +31,7 @@ This project focuses on analyzing sales performance using Tableau. An interactiv
 
 ## 📁 Project Files
 - `Sales-Financial-Tableau-Project.twbx` – Packaged Tableau workbook.
-- `Dashboard_Screenshot.png` – Dashboard preview.
+- `Screenshot (45).png` – Dashboard preview.
 
 ## 💡 Key Learnings
 - Dashboard creation using Tableau.
